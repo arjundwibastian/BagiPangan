@@ -12,7 +12,9 @@
 
 BagiPangan (formerly ZeroHunger) connects people who have **extra food** with people who **need it**. A donor posts a food listing, a recipient asks for food nearby, and the two are linked through a claim with a simple pickup code.
 
-It started as a hacktiv8 final project and grew into a small, production-shaped stack: four Go microservices talking over gRPC, a React frontend, and a deployment that runs entirely behind Cloudflare — no inbound ports required.
+BagiPangan was originally developed as a Hacktiv8 final project by [Arjun Dwi Bastian](https://github.com/arjundwibastian) and [Anugrah Rasisputra (@egarasis)](https://github.com/egarasis).
+
+It grew into a small, production-shaped stack: four Go microservices talking over gRPC, a React frontend, and a deployment that runs entirely behind Cloudflare — no inbound ports required.
 
 ---
 
